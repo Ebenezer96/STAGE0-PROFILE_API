@@ -4,6 +4,8 @@ import httpx
 from datetime import datetime, timezone
 import uvicorn 
 
+import utils.transport
+import utils.session
 app = FastAPI()
 
 @app.get("/me")
